@@ -86,6 +86,7 @@ header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
+	flex-wrap: wrap;
 }
 .logo{
 	width: 260px;
@@ -102,6 +103,18 @@ header {
 }
 .devis {
 	background-color: var(--secondary-color);
+}
+
+nav {
+	width: 100%;
+	background-color: #e8f0f7;
+	padding: 15px 0;
+}
+nav ul{
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
 }
 
 #banner {
